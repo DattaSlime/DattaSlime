@@ -209,13 +209,12 @@ Backend component integrating server-side application logic and database service
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DattaSlime&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DattaSlime&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" />
+<img width="49%" src="./assets/project-stats.svg" alt="Featured project activity and commit counts" />
+<img width="49%" src="./assets/project-languages.svg" alt="Core project languages" />
 
 <br/><br/>
 
-<img width="85%" src="https://streak-stats.demolab.com?user=DattaSlime&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" />
+<img width="85%" src="https://streak-stats.demolab.com?user=DattaSlime&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" alt="GitHub contribution streak" />
 
 </div>
 
@@ -225,7 +224,13 @@ Backend component integrating server-side application logic and database service
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DattaSlime&bg_color=0D1117&color=38BDF8&line=818CF8&point=FFFFFF&area=true&hide_border=true" />
+<a href="https://github.com/DattaSlime#js-contribution-activity">
+<img width="100%" src="./assets/project-activity.svg" alt="Weekly commits across featured repositories in the last 90 days" />
+</a>
+
+[View full GitHub contribution history](https://github.com/DattaSlime#js-contribution-activity)
+
+<sub>Project activity uses public commit history from the five featured repositories. The GitHub contribution calendar may include other activity.</sub>
 
 </div>
 
