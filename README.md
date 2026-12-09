@@ -1,68 +1,124 @@
 <div align="center">
 
-# Hi, I'm DattaSlime 👋
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+DattaSlime+%F0%9F%91%8B;Systems+Engineering+Student;Web+Developer+%7C+Data+%26+AI+Enthusiast;Open+to+Remote+Opportunities" alt="Typing SVG" />
 
-### Systems Engineering Student · Web Development · Data & AI
+<br>
 
-Lima, Peru | Native Spanish speaker | Open to remote opportunities
-
-![Web Development](https://img.shields.io/badge/Web%20Development-2563EB?style=flat-square)
-![Data Analytics](https://img.shields.io/badge/Data%20Analytics-0F766E?style=flat-square)
-![AI and Technology](https://img.shields.io/badge/AI%20%26%20Technology-475569?style=flat-square)
+<img src="https://img.shields.io/badge/Location-Lima%2C%20Peru-0EA5E9?style=for-the-badge&logo=googlemaps&logoColor=white" />
+<img src="https://img.shields.io/badge/Language-Spanish%20(Native)-22C55E?style=for-the-badge&logo=googletranslate&logoColor=white" />
+<img src="https://img.shields.io/badge/Focus-Web%20Development-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/Interest-AI%20%26%20Data-F59E0B?style=for-the-badge&logo=openai&logoColor=white" />
 
 </div>
 
 ---
 
-## About me
+## 🚀 About Me
 
-I'm a Systems Engineering student in my eighth academic semester, based in Peru. I enjoy building practical digital solutions, learning new technologies and turning ideas into functional applications.
+I'm a **Systems Engineering student** currently in my **eighth semester**, based in **Peru**.  
+I enjoy building practical digital solutions, learning new technologies, and creating projects that combine **functionality**, **design**, and **real-world usefulness**.
 
-My projects include responsive websites, frontend and backend development, interactive learning platforms and data visualization. I'm particularly interested in artificial intelligence, software quality, automation and cybersecurity.
+I'm interested in:
 
-I'm open to remote work, freelance projects and internships where I can apply my technical skills, attention to detail and willingness to learn.
+- 💻 Web development
+- 🤖 Artificial intelligence
+- 📊 Data analysis
+- 🔐 Cybersecurity
+- ⚙️ Automation and digital solutions
 
-## Technologies & tools
-
-| Area | Technologies |
-| --- | --- |
-| **Frontend** | HTML, CSS, JavaScript, TypeScript, Angular, Ionic |
-| **Backend** | Node.js, Express |
-| **Data & databases** | Python, pandas, NumPy, Streamlit, Plotly, SQL Server, Firebase |
-| **Development tools** | Git, GitHub, Visual Studio Code |
-| **Currently exploring** | Artificial intelligence, automation, cybersecurity, IoT |
-
-## Featured projects
-
-| Project | Overview | Technologies |
-| --- | --- | --- |
-| [**Brasa Express**](https://github.com/DattaSlime/BrasaExpress) | Responsive restaurant menu demo with a shopping cart and simulated WhatsApp ordering. | HTML, CSS, JavaScript |
-| [**Naturgy Academy**](https://github.com/DattaSlime/Naturgy-Academy) | Independent, unofficial learning platform with lessons, quizzes, practice scenarios and progress tracking. | JavaScript, Node.js, HTML, CSS |
-| [**Medical Appointments Dashboard**](https://github.com/DattaSlime/dashboard-citas-medicas) | Academic business intelligence and data visualization project focused on medical appointments. | Python, Streamlit, pandas, Plotly |
-| [**ISP – Frontend**](https://github.com/DattaSlime/isp-frontend) | Application frontend built using Angular and Ionic. | TypeScript, Angular, Ionic |
-| [**ISP – Backend**](https://github.com/DattaSlime/isp-backend) | Backend component for the ISP project, using Express and database integrations. | JavaScript, Node.js, Express, SQL Server |
-
-## Areas of interest
-
-- Software development and software testing
-- Data analysis, data annotation and AI evaluation
-- Technical support and digital process automation
-- Cybersecurity and Internet of Things (IoT)
-
-## Opportunities & collaboration
-
-I'm interested in practical projects and remote opportunities in software development, technical support, digital operations and AI-related tasks.
-
-**Languages:** Spanish (native)
-
-Feel free to explore my projects and development activity on GitHub.
+I’m currently open to **remote work**, **freelance projects**, and **entry-level opportunities** where I can continue growing professionally.
 
 ---
 
+## 🛠️ Tech Stack
+
 <div align="center">
 
-**Always learning. Building practical solutions. Growing through technology.**
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,ionic,nodejs,express,python,firebase,git,github,vscode" />
 
-[Explore my repositories](https://github.com/DattaSlime?tab=repositories) · [GitHub activity](https://github.com/DattaSlime#js-contribution-activity)
+</div>
+
+---
+
+## 📈 GitHub Stats
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=DattaSlime&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DattaSlime&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=DattaSlime&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 Highlights
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=DattaSlime&theme=tokyonight&no-frame=true&row=1&column=6" />
+
+</div>
+
+---
+
+## 🌟 Featured Projects
+
+### 🍗 [BrasaExpress](https://github.com/DattaSlime/BrasaExpress)
+Responsive restaurant website concept with digital menu, shopping cart, and WhatsApp ordering flow.
+
+**Tech:** HTML, CSS, JavaScript
+
+---
+
+### 📚 [Naturgy-Academy](https://github.com/DattaSlime/Naturgy-Academy)
+Interactive training platform inspired by e-learning systems, including modules, lessons, evaluations, and progress tracking.
+
+**Tech:** HTML, CSS, JavaScript, Node.js
+
+---
+
+### 🏥 [dashboard-citas-medicas](https://github.com/DattaSlime/dashboard-citas-medicas)
+Business intelligence and data visualization dashboard for medical appointment management.
+
+**Tech:** Python, Streamlit, pandas, Plotly
+
+---
+
+### 🌐 [isp-frontend](https://github.com/DattaSlime/isp-frontend)
+Frontend application built with Angular and Ionic for an ISP-related system.
+
+**Tech:** TypeScript, Angular, Ionic
+
+---
+
+### ⚙️ [isp-backend](https://github.com/DattaSlime/isp-backend)
+Backend project with Express and database integration.
+
+**Tech:** Node.js, Express, SQL Server
+
+---
+
+## 🎯 Current Goals
+
+- Improve my portfolio and GitHub presence
+- Keep building practical software projects
+- Gain experience in remote tech work
+- Explore AI, data, and cybersecurity opportunities
+
+---
+
+## 🤝 Let's Connect
+
+If you are interested in my work, feel free to explore my repositories and follow my progress here on GitHub.
+
+<div align="center">
+
+### ✨ Always learning. Always building. Always improving. ✨
 
 </div>
