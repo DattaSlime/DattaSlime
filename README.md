@@ -292,6 +292,30 @@ I'm interested in collaborating on meaningful projects, gaining professional exp
 
 ---
 
+## 📄 Professional Resume
+
+<div align="center">
+
+Discover my professional experience, technical skills, education and certifications.
+
+<br/>
+
+<a href="https://github.com/DattaSlime/DattaSlime/blob/main/CV-Erick-Lopez-Publico.pdf">
+<img src="https://img.shields.io/badge/VIEW_RESUME-2563EB?style=for-the-badge&logo=readme&logoColor=white" alt="View Resume"/>
+</a>
+
+<a href="https://raw.githubusercontent.com/DattaSlime/DattaSlime/main/CV-Erick-Lopez-Publico.pdf">
+<img src="https://img.shields.io/badge/DOWNLOAD_CV-0891B2?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV"/>
+</a>
+
+<br/><br/>
+
+<sub>Curriculum Vitae · Spanish · PDF</sub>
+
+</div>
+
+---
+
 ## 🤝 Let's Connect
 
 <div align="center">
