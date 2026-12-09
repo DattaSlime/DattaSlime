@@ -1,124 +1,319 @@
+
+<!-- PREMIUM GITHUB PROFILE | DATTASLIME -->
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+DattaSlime+%F0%9F%91%8B;Systems+Engineering+Student;Web+Developer+%7C+Data+%26+AI+Enthusiast;Open+to+Remote+Opportunities" alt="Typing SVG" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:312E81,100:06B6D4&height=220&section=header&text=DattaSlime&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Systems%20Engineering%20%7C%20Developer%20%7C%20Technology&descAlignY=60&descSize=17" />
 
-<br>
+<a href="https://github.com/DattaSlime">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+space;Systems+Engineering+Student;Building+digital+solutions;Exploring+AI+%26+Cybersecurity;Always+learning.+Always+building." alt="Typing animation" />
+</a>
 
-<img src="https://img.shields.io/badge/Location-Lima%2C%20Peru-0EA5E9?style=for-the-badge&logo=googlemaps&logoColor=white" />
-<img src="https://img.shields.io/badge/Language-Spanish%20(Native)-22C55E?style=for-the-badge&logo=googletranslate&logoColor=white" />
-<img src="https://img.shields.io/badge/Focus-Web%20Development-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" />
-<img src="https://img.shields.io/badge/Interest-AI%20%26%20Data-F59E0B?style=for-the-badge&logo=openai&logoColor=white" />
+<br/>
+
+![Location](https://img.shields.io/badge/📍_Lima-Peru-0F172A?style=for-the-badge&labelColor=1E293B)
+![Status](https://img.shields.io/badge/Status-Open_to_Work-10B981?style=for-the-badge&labelColor=0F172A)
+![Language](https://img.shields.io/badge/Spanish-Native-2563EB?style=for-the-badge&labelColor=0F172A)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## ⚡ About Me
 
-I'm a **Systems Engineering student** currently in my **eighth semester**, based in **Peru**.  
-I enjoy building practical digital solutions, learning new technologies, and creating projects that combine **functionality**, **design**, and **real-world usefulness**.
+> Turning ideas into functional digital experiences through technology, creativity and continuous learning.
 
-I'm interested in:
+```javascript
+const developer = {
+    username: "DattaSlime",
+    location: "Lima, Peru",
+    education: "Systems Engineering",
+    academicSemester: 8,
 
-- 💻 Web development
-- 🤖 Artificial intelligence
-- 📊 Data analysis
-- 🔐 Cybersecurity
-- ⚙️ Automation and digital solutions
+    interests: [
+        "Software Development",
+        "Artificial Intelligence",
+        "Cybersecurity",
+        "Data Analytics",
+        "Automation",
+        "Internet of Things"
+    ],
 
-I’m currently open to **remote work**, **freelance projects**, and **entry-level opportunities** where I can continue growing professionally.
+    currentlyLearning: true,
+    openToWork: true,
+    availableForRemoteWork: true,
+
+    philosophy: "Learn. Build. Improve. Repeat."
+};
+```
+
+I'm a Systems Engineering student passionate about building practical software solutions, developing interactive applications and exploring emerging technologies.
+
+My experience includes academic and independent projects involving web development, data visualization, learning platforms and digital solutions.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technology Arsenal
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,ionic,nodejs,express,python,firebase,git,github,vscode" />
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular&theme=dark" />
+
+<br/>
+
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,python&theme=dark" />
+
+### Databases & Cloud
+
+<img src="https://skillicons.dev/icons?i=firebase,vercel&theme=dark" />
+
+<br/>
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logoColor=white)
+
+### Data Science & Analytics
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,windows&theme=dark" />
 
 </div>
 
 ---
 
-## 📈 GitHub Stats
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🍗 Brasa Express</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/WEB_APPLICATION-F59E0B?style=for-the-badge" />
+</p>
+
+Responsive restaurant website featuring a digital menu, shopping cart and WhatsApp ordering simulation.
+
+**Technologies:** HTML, CSS, JavaScript.
+
+<p align="center">
+<a href="https://github.com/DattaSlime/BrasaExpress">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" />
+</a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🎓 Naturgy Academy</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/E--LEARNING-2563EB?style=for-the-badge" />
+</p>
+
+Independent learning platform with interactive lessons, assessments, simulations and progress tracking. Unofficial educational project.
+
+**Technologies:** JavaScript, HTML, CSS, Node.js.
+
+<p align="center">
+<a href="https://github.com/DattaSlime/Naturgy-Academy">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" />
+</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">📊 Medical Dashboard</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/DATA_ANALYTICS-0891B2?style=for-the-badge" />
+</p>
+
+Academic business intelligence dashboard focused on medical appointment data and interactive visualizations.
+
+**Technologies:** Python, Streamlit, Pandas, Plotly.
+
+<p align="center">
+<a href="https://github.com/DattaSlime/dashboard-citas-medicas">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" />
+</a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🌐 ISP Frontend</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/FRONTEND-7C3AED?style=for-the-badge" />
+</p>
+
+Application frontend developed using modern web and hybrid mobile development technologies.
+
+**Technologies:** Angular, Ionic, TypeScript.
+
+<p align="center">
+<a href="https://github.com/DattaSlime/isp-frontend">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" />
+</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+<h3 align="center">⚙️ ISP Backend</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/BACKEND_DEVELOPMENT-059669?style=for-the-badge" />
+</p>
+
+Backend component integrating server-side application logic and database services.
+
+**Technologies:** Node.js, Express, SQL Server, Firebase.
+
+<p align="center">
+<a href="https://github.com/DattaSlime/isp-backend">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" />
+</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=DattaSlime&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DattaSlime&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DattaSlime&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DattaSlime&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" />
+
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=DattaSlime&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" />
 
 </div>
+
+---
+
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=DattaSlime&theme=tokyonight&hide_border=true" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DattaSlime&bg_color=0D1117&color=38BDF8&line=818CF8&point=FFFFFF&area=true&hide_border=true" />
 
 </div>
 
 ---
 
-## 🏆 Highlights
+## 🧠 Areas of Interest
+
+<details>
+<summary><b>🤖 Artificial Intelligence & Data</b></summary>
+
+<br/>
+
+- AI response evaluation
+- Data annotation
+- Data analysis and visualization
+- Intelligent automation
+- Machine learning fundamentals
+
+</details>
+
+<details>
+<summary><b>💻 Software Engineering</b></summary>
+
+<br/>
+
+- Frontend and backend development
+- Responsive web design
+- Software quality and testing
+- Application development
+- Version control
+
+</details>
+
+<details>
+<summary><b>🔐 Cybersecurity & IoT</b></summary>
+
+<br/>
+
+- Information security fundamentals
+- Network security
+- Internet of Things
+- Smart systems
+- Secure software development
+
+</details>
+
+---
+
+## 🎯 Professional Opportunities
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=DattaSlime&theme=tokyonight&no-frame=true&row=1&column=6" />
+| Area | Availability |
+| :--- | :---: |
+| Web Development | 🟢 Available |
+| AI Evaluation & Data Annotation | 🟢 Open to opportunities |
+| Technical Support | 🟢 Available |
+| Remote Freelance Projects | 🟢 Available |
+| Technology Internships | 🟢 Open to opportunities |
 
 </div>
 
----
-
-## 🌟 Featured Projects
-
-### 🍗 [BrasaExpress](https://github.com/DattaSlime/BrasaExpress)
-Responsive restaurant website concept with digital menu, shopping cart, and WhatsApp ordering flow.
-
-**Tech:** HTML, CSS, JavaScript
-
----
-
-### 📚 [Naturgy-Academy](https://github.com/DattaSlime/Naturgy-Academy)
-Interactive training platform inspired by e-learning systems, including modules, lessons, evaluations, and progress tracking.
-
-**Tech:** HTML, CSS, JavaScript, Node.js
-
----
-
-### 🏥 [dashboard-citas-medicas](https://github.com/DattaSlime/dashboard-citas-medicas)
-Business intelligence and data visualization dashboard for medical appointment management.
-
-**Tech:** Python, Streamlit, pandas, Plotly
-
----
-
-### 🌐 [isp-frontend](https://github.com/DattaSlime/isp-frontend)
-Frontend application built with Angular and Ionic for an ISP-related system.
-
-**Tech:** TypeScript, Angular, Ionic
-
----
-
-### ⚙️ [isp-backend](https://github.com/DattaSlime/isp-backend)
-Backend project with Express and database integration.
-
-**Tech:** Node.js, Express, SQL Server
-
----
-
-## 🎯 Current Goals
-
-- Improve my portfolio and GitHub presence
-- Keep building practical software projects
-- Gain experience in remote tech work
-- Explore AI, data, and cybersecurity opportunities
+I'm interested in collaborating on meaningful projects, gaining professional experience and contributing to innovative digital solutions.
 
 ---
 
 ## 🤝 Let's Connect
 
-If you are interested in my work, feel free to explore my repositories and follow my progress here on GitHub.
-
 <div align="center">
 
-### ✨ Always learning. Always building. Always improving. ✨
+<a href="https://github.com/DattaSlime">
+<img src="https://img.shields.io/badge/GitHub-DattaSlime-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://github.com/DattaSlime?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_My-Portfolio-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=DattaSlime&label=Profile%20Views&color=2563EB&style=flat-square" />
+
+<br/><br/>
+
+### 💡 Learn. Build. Improve. Repeat.
+
+<sub>Building my future, one project at a time.</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:020617&height=120&section=footer" />
 
 </div>
